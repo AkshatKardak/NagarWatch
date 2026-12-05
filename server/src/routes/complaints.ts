@@ -17,7 +17,7 @@ import { uploadSingle } from "../middleware/upload";
 import { addSLAJob } from "../jobs/slaQueue";
 import { calculatePriorityScore } from "../services/priorityService";
 import { assignWardToComplaint, findNearbyComplaints } from "../services/geoService";
-import { getSLADeadline } from "../services/slaService";
+import { getSLADeadline, pauseSLA, resumeSLA } from "../services/slaService";
 import { sendResolutionEmail } from "../services/emailService";
 import {
   submitResolutionProof,
@@ -727,6 +727,7 @@ router.patch(
         return;
       }
 
+      const previousStatus = complaint.status;
       complaint.status = normalizedStatus as ComplaintStatus;
       if (normalizedStatus === "resolved") {
         complaint.resolvedAt = new Date();
@@ -746,6 +747,15 @@ router.patch(
       });
 
       await complaint.save();
+
+      if (normalizedStatus === "awaiting_citizen_verification" || normalizedStatus === "resolved") {
+        await pauseSLA(complaint._id.toString());
+      } else if (
+        normalizedStatus === "reopened" ||
+        (previousStatus === "awaiting_citizen_verification" && normalizedStatus === "in_progress")
+      ) {
+        await resumeSLA(complaint._id.toString());
+      }
 
       try {
         getIO().to("civic-map").emit("complaint:updated", complaint);
@@ -942,6 +952,7 @@ router.post(
       });
 
       await complaint.save();
+      await pauseSLA(complaint._id.toString(), complaint.resolvedAt);
 
       const submitter = await User.findById(
         complaint.submittedBy

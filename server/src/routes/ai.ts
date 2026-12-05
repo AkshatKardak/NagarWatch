@@ -5,6 +5,10 @@ import { uploadSingle } from "../middleware/upload";
 import { getComplaintAssistance } from "../services/ai/gemini.service";
 import { translateText } from "../services/translation/sarvamTranslation.service";
 import { transcribeAudio } from "../services/transcription/sarvamSpeech.service";
+import {
+  renderMaharashtraFormA,
+  RTIValidationError,
+} from "../services/rti/rtiTemplate.service";
 
 const router = Router();
 
@@ -114,18 +118,32 @@ async function callGeminiVision(
   }
 }
 
-// ─── 1. RTI Letter Generator ─────────────────────────────────────────────────
+// ─── 1. RTI Letter Generator (Maharashtra RTI Rules Form 'A' Rule 3(1)) ──────
 // POST /api/v1/ai/rti
 router.post("/rti", requireAuth, async (req: Request, res: Response): Promise<void> => {
-  const { complaintId, applicantName, applicantAddress, applicantPhone } = req.body as {
-    complaintId: string;
-    applicantName: string;
-    applicantAddress: string;
+  const {
+    complaintId,
+    applicantName,
+    applicantAddress,
+    applicantPhone,
+    deliveryMode,
+    isBpl,
+    place,
+  } = req.body as {
+    complaintId?: string;
+    applicantName?: string;
+    applicantAddress?: string;
     applicantPhone?: string;
+    deliveryMode?: string;
+    isBpl?: boolean;
+    place?: string;
   };
 
-  if (!complaintId || !applicantName || !applicantAddress) {
-    res.status(400).json({ success: false, message: "complaintId, applicantName and applicantAddress are required" });
+  if (!complaintId || !applicantName?.trim() || !applicantAddress?.trim()) {
+    res.status(400).json({
+      success: false,
+      message: "complaintId, applicantName and applicantAddress are required",
+    });
     return;
   }
 
@@ -135,44 +153,59 @@ router.post("/rti", requireAuth, async (req: Request, res: Response): Promise<vo
     return;
   }
 
-  const daysPending = Math.floor(
-    (Date.now() - new Date(complaint.createdAt as Date).getTime()) / (1000 * 60 * 60 * 24)
-  );
+  const createdAtDate = new Date(complaint.createdAt as Date);
+  const daysPending = Math.floor((Date.now() - createdAtDate.getTime()) / (1000 * 60 * 60 * 24));
+  const wardDoc = (complaint as any).ward as { name?: string; city?: string } | undefined;
+  const wardLabel = wardDoc?.name || "Municipal Ward Office";
+  const cityLabel = wardDoc?.city || "Mumbai";
+  const addressLabel = (complaint.location as any)?.address || "Recorded Civic Site";
 
-  const prompt = `
-You are an expert in Indian RTI (Right to Information Act, 2005) law.
-
-Generate a formal RTI application letter in English for the following civic complaint that has been UNRESOLVED for ${daysPending} days.
-
-Complaint Details:
-- Title: ${complaint.title}
-- Category: ${complaint.category}
-- Description: ${complaint.description}
-- Location: ${(complaint.location as any)?.address || "N/A"}
-- Ward: ${(complaint as any).ward?.name || "N/A"}
-- Status: ${complaint.status}
-- Submitted on: ${new Date(complaint.createdAt as Date).toDateString()}
-- Days Pending: ${daysPending}
-
-Applicant Details:
-- Name: ${applicantName}
-- Address: ${applicantAddress}
-- Phone: ${applicantPhone || "N/A"}
-
-Generate a professional RTI letter with:
-1. Proper RTI Act 2005 legal citations (Section 6(1) for filing, Section 7(1) for 30-day timeline)
-2. Specific information sought about the status, inspection records, and reason for non-resolution
-3. 30-day response deadline reminder per Section 7
-4. First Appellate Authority details reminder under Section 19(1)
-5. Formal salutation and closing
-
-Return only the letter text, formatted properly with paragraph breaks. Do not include markdown code fences.
-`;
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const submittedStr = createdAtDate.toISOString().slice(0, 10);
 
   try {
-    const letter = await callGemini(prompt);
-    res.json({ success: true, letter, daysPending, complaint: { title: complaint.title, id: complaintId } });
+    const rendered = renderMaharashtraFormA({
+      complaintId: String(complaintId),
+      publicAuthority: `Municipal Corporation (${cityLabel}) — ${wardLabel}`,
+      applicantName,
+      applicantAddress,
+      applicantPhone: applicantPhone || "Not Provided",
+      subjectMatter: `Unresolved civic grievance (${complaint.category}): "${complaint.title}" at ${addressLabel} (Status: ${complaint.status}, Pending: ${daysPending} days).`,
+      informationPeriod: `From complaint registration date (${submittedStr}) to application date (${todayStr}) [${daysPending} days pending].`,
+      informationDescription: [
+        `(a) Daily progress report and official inspection notes recorded on Grievance #${complaintId}.`,
+        `(b) Name, designation, and contact office of the Ward Engineer / officer accountable under the Citizens Charter SLA.`,
+        `(c) Recorded written reasons for non-resolution beyond prescribed statutory SLA limits.`,
+        `(d) Copy of work order, contractor assignment, and resolution verification records (if any).`,
+      ].join("\n         "),
+      deliveryMode: deliveryMode || "By Registered Post & Electronic Copy via NagarWatch",
+      feeDetails: isBpl
+        ? "Fee Exempted under Section 7(5) proviso (Valid BPL Ration Card Reference Required)."
+        : "Rs. 10/- Statutory Application Fee (Court Fee Stamp / Indian Postal Order / Online Challan under Rule 3).",
+      isBpl: Boolean(isBpl),
+      place: place || cityLabel,
+      applicationDate: todayStr,
+      daysPending,
+    });
+
+    res.json({
+      success: true,
+      formCode: rendered.formCode,
+      schemaValid: rendered.schemaValid,
+      letter: rendered.letter,
+      structuredPetition: rendered.fields,
+      daysPending,
+      complaint: { title: complaint.title, id: complaintId },
+    });
   } catch (err: any) {
+    if (err instanceof RTIValidationError) {
+      res.status(400).json({
+        success: false,
+        message: err.message,
+        missingFields: err.missingFields,
+      });
+      return;
+    }
     res.status(500).json({ success: false, message: err.message });
   }
 });

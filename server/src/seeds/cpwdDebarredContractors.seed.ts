@@ -38,7 +38,7 @@ export async function seedCPWDDebarredContractors(): Promise<{ total: number; cr
 
   const apiUrl = process.env.CPWD_DEBARRED_API || "https://opendata.best/api/v1/in_cpwd_debarred_contractors";
   try {
-    const res = await fetch(apiUrl, { method: "GET" });
+    const res = await fetch(apiUrl, { method: "GET", signal: AbortSignal.timeout(2500) });
     if (res.ok) {
       const data = (await res.json()) as any;
       const apiList = Array.isArray(data) ? data : data.data || data.results || [];

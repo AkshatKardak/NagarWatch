@@ -21,6 +21,7 @@ interface RedisClient extends Redis {
 export const redis: RedisClient = Object.assign(client, { isConnected: false });
 
 (async () => {
+  if (!redisUrl || !redisToken) return;
   try {
     await client.set("__health_check__", "ok");
     const result = await client.get("__health_check__");

@@ -5,6 +5,7 @@ import User from "../../models/User";
 import { getIO } from "../../config/socket";
 import { sendResolutionEmail } from "../emailService";
 import { getSingleContractorPerformance } from "../analytics/contractorPerformance.service";
+import { pauseSLA, resumeSLA } from "../slaService";
 
 export interface SubmitResolutionProofParams {
   complaintId: string;
@@ -77,6 +78,7 @@ export async function submitResolutionProof(
   });
 
   await complaint.save();
+  const paused = await pauseSLA(complaint._id.toString());
 
   // 5. Notify citizen submitter
   const submitter = await User.findById(complaint.submittedBy).lean();
@@ -106,7 +108,7 @@ export async function submitResolutionProof(
     console.warn("Socket broadcast error:", socketErr);
   }
 
-  return complaint;
+  return paused || complaint;
 }
 
 export async function verifyCitizenResolution(
@@ -214,6 +216,8 @@ export async function reopenComplaint(
   });
 
   await complaint.save();
+  const resumed = await resumeSLA(complaint._id.toString());
+  const finalComplaint = resumed || complaint;
 
   // 2. Notify assigned contractor and authority
   if (complaint.assignedContractor) {
@@ -224,12 +228,12 @@ export async function reopenComplaint(
   try {
     const io = getIO();
     io.to("civic-map").emit("complaint_reopened", {
-      complaintId: complaint._id,
+      complaintId: finalComplaint._id,
       status: "reopened",
       reason: rejectionReason,
     });
-    io.to("civic-map").emit("complaint:updated", complaint);
+    io.to("civic-map").emit("complaint:updated", finalComplaint);
   } catch {}
 
-  return complaint;
+  return finalComplaint;
 }

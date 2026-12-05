@@ -1,0 +1,2801 @@
+{
+  "iterations": 200,
+  "perturbationBand": "+/-20% independent per weight",
+  "seed": 20261205,
+  "targetMinSpearman": 0.9,
+  "passed": true,
+  "meanSpearman": 0.998513,
+  "worstCaseSpearman": 0.993921,
+  "worstCaseIteration": 22,
+  "worstCaseDrivingInput": "Resolution Rate",
+  "worstCaseDriverDetails": {
+    "key": "resolutionRate",
+    "input": "Resolution Rate",
+    "singleInputCorrelation": 0.996965,
+    "deltaPct": 17.57
+  },
+  "baseWeights": {
+    "resolutionRate": 0.3,
+    "slaCompliance": 0.25,
+    "resolutionSpeed": 0.15,
+    "lowPendingRatio": 0.15,
+    "lowReopeningRatio": 0.1,
+    "lowCriticalRatio": 0.05
+  },
+  "baseRanking": [
+    {
+      "rank": 1,
+      "wardName": "Ward A (Colaba & Fort)",
+      "score": 89
+    },
+    {
+      "rank": 2,
+      "wardName": "Ward 4 (Kothrud)",
+      "score": 82
+    },
+    {
+      "rank": 3,
+      "wardName": "Ward H/West (Bandra West)",
+      "score": 81
+    },
+    {
+      "rank": 4,
+      "wardName": "Ward D (Malabar Hill)",
+      "score": 80
+    },
+    {
+      "rank": 5,
+      "wardName": "Ward 8 (Aundh)",
+      "score": 74
+    },
+    {
+      "rank": 6,
+      "wardName": "Ward K/West (Andheri West)",
+      "score": 71
+    },
+    {
+      "rank": 7,
+      "wardName": "Ward T (Mulund)",
+      "score": 70
+    },
+    {
+      "rank": 8,
+      "wardName": "Ward S (Bhandup & Powai)",
+      "score": 60
+    },
+    {
+      "rank": 9,
+      "wardName": "Ward L (Kurla)",
+      "score": 58
+    },
+    {
+      "rank": 10,
+      "wardName": "Ward M/East (Govandi & Mankhurd)",
+      "score": 46
+    }
+  ],
+  "worstCaseTrial": {
+    "iteration": 22,
+    "spearman": 0.993921,
+    "deltasPct": {
+      "resolutionRate": 17.57,
+      "slaCompliance": -18.78,
+      "resolutionSpeed": 15.58,
+      "lowPendingRatio": -8.38,
+      "lowReopeningRatio": 0.82,
+      "lowCriticalRatio": 2.21
+    },
+    "perturbedWeights": {
+      "resolutionRate": 0.352696,
+      "slaCompliance": 0.203046,
+      "resolutionSpeed": 0.173374,
+      "lowPendingRatio": 0.137431,
+      "lowReopeningRatio": 0.10082,
+      "lowCriticalRatio": 0.051104
+    },
+    "ranking": [
+      {
+        "rank": 1,
+        "wardName": "Ward A (Colaba & Fort)",
+        "score": 89
+      },
+      {
+        "rank": 2,
+        "wardName": "Ward 4 (Kothrud)",
+        "score": 82
+      },
+      {
+        "rank": 3,
+        "wardName": "Ward H/West (Bandra West)",
+        "score": 80
+      },
+      {
+        "rank": 4,
+        "wardName": "Ward D (Malabar Hill)",
+        "score": 80
+      },
+      {
+        "rank": 5,
+        "wardName": "Ward 8 (Aundh)",
+        "score": 73
+      },
+      {
+        "rank": 6,
+        "wardName": "Ward K/West (Andheri West)",
+        "score": 70
+      },
+      {
+        "rank": 7,
+        "wardName": "Ward T (Mulund)",
+        "score": 70
+      },
+      {
+        "rank": 8,
+        "wardName": "Ward S (Bhandup & Powai)",
+        "score": 59
+      },
+      {
+        "rank": 9,
+        "wardName": "Ward L (Kurla)",
+        "score": 57
+      },
+      {
+        "rank": 10,
+        "wardName": "Ward M/East (Govandi & Mankhurd)",
+        "score": 45
+      }
+    ]
+  },
+  "singleInputSensitivity": [
+    {
+      "key": "resolutionRate",
+      "input": "Resolution Rate",
+      "baseWeight": 0.3,
+      "minus20PctSpearman": 1,
+      "plus20PctSpearman": 0.996965,
+      "minSpearman": 0.996965
+    },
+    {
+      "key": "slaCompliance",
+      "input": "SLA Compliance",
+      "baseWeight": 0.25,
+      "minus20PctSpearman": 0.996965,
+      "plus20PctSpearman": 1,
+      "minSpearman": 0.996965
+    },
+    {
+      "key": "resolutionSpeed",
+      "input": "Resolution Speed",
+      "baseWeight": 0.15,
+      "minus20PctSpearman": 1,
+      "plus20PctSpearman": 0.996965,
+      "minSpearman": 0.996965
+    },
+    {
+      "key": "lowPendingRatio",
+      "input": "Backlog Control (Low Pending Ratio)",
+      "baseWeight": 0.15,
+      "minus20PctSpearman": 1,
+      "plus20PctSpearman": 0.996965,
+      "minSpearman": 0.996965
+    },
+    {
+      "key": "lowReopeningRatio",
+      "input": "Repair Quality (Low Reopening Ratio)",
+      "baseWeight": 0.1,
+      "minus20PctSpearman": 1,
+      "plus20PctSpearman": 1,
+      "minSpearman": 1
+    },
+    {
+      "key": "lowCriticalRatio",
+      "input": "Hazard Load (Low Critical Ratio)",
+      "baseWeight": 0.05,
+      "minus20PctSpearman": 1,
+      "plus20PctSpearman": 0.996965,
+      "minSpearman": 0.996965
+    }
+  ],
+  "trialsSummary": [
+    {
+      "iteration": 1,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -3.09,
+        "slaCompliance": -17.97,
+        "resolutionSpeed": -0.73,
+        "lowPendingRatio": -4.9,
+        "lowReopeningRatio": -19.13,
+        "lowCriticalRatio": 14.16
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 2,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -2.48,
+        "slaCompliance": 14.98,
+        "resolutionSpeed": 14.85,
+        "lowPendingRatio": 0.22,
+        "lowReopeningRatio": -9.1,
+        "lowCriticalRatio": -2.34
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 3,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 19.91,
+        "slaCompliance": -3.53,
+        "resolutionSpeed": -15.08,
+        "lowPendingRatio": -4.37,
+        "lowReopeningRatio": -7.78,
+        "lowCriticalRatio": 4.16
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 4,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -11.47,
+        "slaCompliance": 2.42,
+        "resolutionSpeed": -13.86,
+        "lowPendingRatio": -11.56,
+        "lowReopeningRatio": 7.64,
+        "lowCriticalRatio": 18.15
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 5,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -12.22,
+        "slaCompliance": -15.97,
+        "resolutionSpeed": 4.24,
+        "lowPendingRatio": 5.28,
+        "lowReopeningRatio": -8.4,
+        "lowCriticalRatio": 3.62
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 6,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 2.74,
+        "slaCompliance": -7.27,
+        "resolutionSpeed": 16.49,
+        "lowPendingRatio": 1.78,
+        "lowReopeningRatio": -6.04,
+        "lowCriticalRatio": 16.41
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 7,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.21,
+        "slaCompliance": 8.56,
+        "resolutionSpeed": -8.19,
+        "lowPendingRatio": 12.03,
+        "lowReopeningRatio": 4.81,
+        "lowCriticalRatio": -19.68
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 8,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 11.75,
+        "slaCompliance": 15.65,
+        "resolutionSpeed": -15.33,
+        "lowPendingRatio": -12.47,
+        "lowReopeningRatio": 16.63,
+        "lowCriticalRatio": -2.45
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 9,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -13.95,
+        "slaCompliance": -13.53,
+        "resolutionSpeed": -9.97,
+        "lowPendingRatio": 8.4,
+        "lowReopeningRatio": 12.97,
+        "lowCriticalRatio": -12.32
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 10,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 4.07,
+        "slaCompliance": 16.52,
+        "resolutionSpeed": 14.16,
+        "lowPendingRatio": 19.79,
+        "lowReopeningRatio": 16.54,
+        "lowCriticalRatio": 16.46
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 11,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 7.9,
+        "slaCompliance": 2.54,
+        "resolutionSpeed": 15.05,
+        "lowPendingRatio": 2.89,
+        "lowReopeningRatio": -15.38,
+        "lowCriticalRatio": -6.88
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 12,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -13.86,
+        "slaCompliance": 1.97,
+        "resolutionSpeed": -14.43,
+        "lowPendingRatio": 13.01,
+        "lowReopeningRatio": 8.83,
+        "lowCriticalRatio": 7.82
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 13,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -2.8,
+        "slaCompliance": -3.52,
+        "resolutionSpeed": -2.61,
+        "lowPendingRatio": -12.36,
+        "lowReopeningRatio": 0.36,
+        "lowCriticalRatio": -2.19
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 14,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -10.45,
+        "slaCompliance": -1.96,
+        "resolutionSpeed": -19.54,
+        "lowPendingRatio": 11.53,
+        "lowReopeningRatio": -1.96,
+        "lowCriticalRatio": -10.57
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 15,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -3.87,
+        "slaCompliance": 2.61,
+        "resolutionSpeed": -15.82,
+        "lowPendingRatio": -13.14,
+        "lowReopeningRatio": 15.27,
+        "lowCriticalRatio": 4.21
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 16,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 0.48,
+        "slaCompliance": 9.11,
+        "resolutionSpeed": -15.61,
+        "lowPendingRatio": 12.41,
+        "lowReopeningRatio": -19.35,
+        "lowCriticalRatio": 10.55
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 17,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -11.75,
+        "slaCompliance": 18.54,
+        "resolutionSpeed": 9.3,
+        "lowPendingRatio": -4.03,
+        "lowReopeningRatio": -4.48,
+        "lowCriticalRatio": -10.64
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 18,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -11.59,
+        "slaCompliance": -11.53,
+        "resolutionSpeed": 0.69,
+        "lowPendingRatio": 12.88,
+        "lowReopeningRatio": -13.46,
+        "lowCriticalRatio": -3.86
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 19,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 19.01,
+        "slaCompliance": 0.4,
+        "resolutionSpeed": 15.55,
+        "lowPendingRatio": 18.06,
+        "lowReopeningRatio": -14.74,
+        "lowCriticalRatio": -6.52
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 20,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 5.72,
+        "slaCompliance": -13.37,
+        "resolutionSpeed": -10.16,
+        "lowPendingRatio": -19.22,
+        "lowReopeningRatio": 4.94,
+        "lowCriticalRatio": -7.14
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 21,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -7.71,
+        "slaCompliance": 4.46,
+        "resolutionSpeed": 9.65,
+        "lowPendingRatio": -15.49,
+        "lowReopeningRatio": -1.06,
+        "lowCriticalRatio": 17.01
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 22,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": 17.57,
+        "slaCompliance": -18.78,
+        "resolutionSpeed": 15.58,
+        "lowPendingRatio": -8.38,
+        "lowReopeningRatio": 0.82,
+        "lowCriticalRatio": 2.21
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 23,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": 19.11,
+        "slaCompliance": -16.13,
+        "resolutionSpeed": 19.18,
+        "lowPendingRatio": -14.93,
+        "lowReopeningRatio": -0.26,
+        "lowCriticalRatio": -14.64
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 24,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": 14.1,
+        "slaCompliance": -16,
+        "resolutionSpeed": 10.51,
+        "lowPendingRatio": 19.52,
+        "lowReopeningRatio": 7.04,
+        "lowCriticalRatio": 15.81
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 25,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 2.98,
+        "slaCompliance": 13.98,
+        "resolutionSpeed": -3.1,
+        "lowPendingRatio": -0.52,
+        "lowReopeningRatio": 1.88,
+        "lowCriticalRatio": -8.09
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 26,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -19.01,
+        "slaCompliance": 1.93,
+        "resolutionSpeed": -5.76,
+        "lowPendingRatio": -9.17,
+        "lowReopeningRatio": 11.45,
+        "lowCriticalRatio": -5.67
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 27,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 0.47,
+        "slaCompliance": -12.71,
+        "resolutionSpeed": -4.4,
+        "lowPendingRatio": -1.01,
+        "lowReopeningRatio": 3.14,
+        "lowCriticalRatio": 6.44
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 28,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 11.34,
+        "slaCompliance": 14.6,
+        "resolutionSpeed": 10.37,
+        "lowPendingRatio": 20,
+        "lowReopeningRatio": -13.82,
+        "lowCriticalRatio": 8.15
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 29,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -13.88,
+        "slaCompliance": 10.25,
+        "resolutionSpeed": -16.02,
+        "lowPendingRatio": -10.65,
+        "lowReopeningRatio": 3.28,
+        "lowCriticalRatio": -16.77
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 30,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 1.93,
+        "slaCompliance": -4.13,
+        "resolutionSpeed": 6.59,
+        "lowPendingRatio": -17.66,
+        "lowReopeningRatio": -7.96,
+        "lowCriticalRatio": -19.51
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 31,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 12.09,
+        "slaCompliance": 10.03,
+        "resolutionSpeed": 17.88,
+        "lowPendingRatio": -0.81,
+        "lowReopeningRatio": -14.77,
+        "lowCriticalRatio": -4.74
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 32,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -10.19,
+        "slaCompliance": 6.64,
+        "resolutionSpeed": 8.45,
+        "lowPendingRatio": -14.95,
+        "lowReopeningRatio": 19.81,
+        "lowCriticalRatio": 17.71
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 33,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -15.92,
+        "slaCompliance": -4.1,
+        "resolutionSpeed": -3.12,
+        "lowPendingRatio": 5.55,
+        "lowReopeningRatio": -14.84,
+        "lowCriticalRatio": 5.84
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 34,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 15.41,
+        "slaCompliance": 0.37,
+        "resolutionSpeed": 14.98,
+        "lowPendingRatio": 3.34,
+        "lowReopeningRatio": -19.55,
+        "lowCriticalRatio": 2.76
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 35,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -19.02,
+        "slaCompliance": -3.04,
+        "resolutionSpeed": 4.68,
+        "lowPendingRatio": 3.02,
+        "lowReopeningRatio": 1.84,
+        "lowCriticalRatio": 19.16
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 36,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 2.62,
+        "slaCompliance": -7.08,
+        "resolutionSpeed": 1.39,
+        "lowPendingRatio": -18.25,
+        "lowReopeningRatio": -4.24,
+        "lowCriticalRatio": 13.83
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 37,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -0.4,
+        "slaCompliance": -8.56,
+        "resolutionSpeed": 15.58,
+        "lowPendingRatio": -11.63,
+        "lowReopeningRatio": 1.54,
+        "lowCriticalRatio": 4.29
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 38,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": 6.24,
+        "slaCompliance": -19.21,
+        "resolutionSpeed": -1,
+        "lowPendingRatio": 19.3,
+        "lowReopeningRatio": 18.82,
+        "lowCriticalRatio": -14.55
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 39,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -13.21,
+        "slaCompliance": -18.75,
+        "resolutionSpeed": -10.81,
+        "lowPendingRatio": 2.45,
+        "lowReopeningRatio": -14,
+        "lowCriticalRatio": -17.25
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 40,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 10.96,
+        "slaCompliance": -13.71,
+        "resolutionSpeed": 16.95,
+        "lowPendingRatio": 11.08,
+        "lowReopeningRatio": -13.22,
+        "lowCriticalRatio": -6.48
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 41,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 10.54,
+        "slaCompliance": -5.31,
+        "resolutionSpeed": 3.64,
+        "lowPendingRatio": -16.78,
+        "lowReopeningRatio": 2.28,
+        "lowCriticalRatio": 15.34
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 42,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 1.01,
+        "slaCompliance": -5.75,
+        "resolutionSpeed": 7.84,
+        "lowPendingRatio": -13.86,
+        "lowReopeningRatio": -4.57,
+        "lowCriticalRatio": -13.99
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 43,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 2.88,
+        "slaCompliance": 5.94,
+        "resolutionSpeed": 5.28,
+        "lowPendingRatio": -16.43,
+        "lowReopeningRatio": 12.51,
+        "lowCriticalRatio": -2.89
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 44,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 15.77,
+        "slaCompliance": -2.01,
+        "resolutionSpeed": 16.42,
+        "lowPendingRatio": -8.52,
+        "lowReopeningRatio": 5.86,
+        "lowCriticalRatio": 8.95
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 45,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -11.02,
+        "slaCompliance": -13.92,
+        "resolutionSpeed": -9.93,
+        "lowPendingRatio": 0.78,
+        "lowReopeningRatio": 9.02,
+        "lowCriticalRatio": -5.03
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 46,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 19.39,
+        "slaCompliance": 19.14,
+        "resolutionSpeed": -0.84,
+        "lowPendingRatio": -18.43,
+        "lowReopeningRatio": -19.76,
+        "lowCriticalRatio": -4.86
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 47,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -10.14,
+        "slaCompliance": 18.29,
+        "resolutionSpeed": 13.19,
+        "lowPendingRatio": -1.18,
+        "lowReopeningRatio": 16.16,
+        "lowCriticalRatio": -11.95
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 48,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 5.09,
+        "slaCompliance": 7.61,
+        "resolutionSpeed": -6.8,
+        "lowPendingRatio": 18.58,
+        "lowReopeningRatio": -8.09,
+        "lowCriticalRatio": -4.75
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 49,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 4.92,
+        "slaCompliance": 19.19,
+        "resolutionSpeed": 18.74,
+        "lowPendingRatio": -7.07,
+        "lowReopeningRatio": 6.98,
+        "lowCriticalRatio": -9.29
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 50,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -8.65,
+        "slaCompliance": -19.74,
+        "resolutionSpeed": -10.04,
+        "lowPendingRatio": 18.21,
+        "lowReopeningRatio": -0.74,
+        "lowCriticalRatio": 12.83
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 51,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 7.46,
+        "slaCompliance": -8.99,
+        "resolutionSpeed": 19.74,
+        "lowPendingRatio": 8.34,
+        "lowReopeningRatio": -15.42,
+        "lowCriticalRatio": -16.03
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 52,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 9.9,
+        "slaCompliance": 6.52,
+        "resolutionSpeed": -15.85,
+        "lowPendingRatio": -15.19,
+        "lowReopeningRatio": -17.58,
+        "lowCriticalRatio": -4.46
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 53,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -4.77,
+        "slaCompliance": -15.34,
+        "resolutionSpeed": 1.11,
+        "lowPendingRatio": 7.1,
+        "lowReopeningRatio": 6.07,
+        "lowCriticalRatio": 7.37
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 54,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 17.45,
+        "slaCompliance": 14.33,
+        "resolutionSpeed": 11.51,
+        "lowPendingRatio": -18.61,
+        "lowReopeningRatio": -6.39,
+        "lowCriticalRatio": 9.13
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 55,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -1.89,
+        "slaCompliance": 14.19,
+        "resolutionSpeed": 1.76,
+        "lowPendingRatio": -7.97,
+        "lowReopeningRatio": -1.53,
+        "lowCriticalRatio": -16.89
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 56,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 2.76,
+        "slaCompliance": 14.78,
+        "resolutionSpeed": -9.07,
+        "lowPendingRatio": -13.83,
+        "lowReopeningRatio": -15.78,
+        "lowCriticalRatio": 18.42
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 57,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": 13.16,
+        "slaCompliance": -18.54,
+        "resolutionSpeed": -2.48,
+        "lowPendingRatio": 2.23,
+        "lowReopeningRatio": 5.66,
+        "lowCriticalRatio": -13.13
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 58,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 16.79,
+        "slaCompliance": -8.08,
+        "resolutionSpeed": -4.98,
+        "lowPendingRatio": 5.29,
+        "lowReopeningRatio": 0.86,
+        "lowCriticalRatio": -0.07
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 59,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 12.28,
+        "slaCompliance": -11.86,
+        "resolutionSpeed": 16.96,
+        "lowPendingRatio": 6.79,
+        "lowReopeningRatio": -18.47,
+        "lowCriticalRatio": 10.3
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 60,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 4.88,
+        "slaCompliance": -16.34,
+        "resolutionSpeed": -12.67,
+        "lowPendingRatio": -7.37,
+        "lowReopeningRatio": -12.76,
+        "lowCriticalRatio": 8.3
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 61,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 0.64,
+        "slaCompliance": 14.33,
+        "resolutionSpeed": -3.54,
+        "lowPendingRatio": 10.8,
+        "lowReopeningRatio": 13.82,
+        "lowCriticalRatio": 5.22
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 62,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -17.68,
+        "slaCompliance": 16.69,
+        "resolutionSpeed": 16.13,
+        "lowPendingRatio": -3.16,
+        "lowReopeningRatio": -18.33,
+        "lowCriticalRatio": -4.67
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 63,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": 4.51,
+        "slaCompliance": -18.69,
+        "resolutionSpeed": -9,
+        "lowPendingRatio": -7.19,
+        "lowReopeningRatio": 10.87,
+        "lowCriticalRatio": -17.48
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 64,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 18.77,
+        "slaCompliance": 0.4,
+        "resolutionSpeed": -10.91,
+        "lowPendingRatio": 17.43,
+        "lowReopeningRatio": -16.78,
+        "lowCriticalRatio": 12.43
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 65,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -18.22,
+        "slaCompliance": -16.08,
+        "resolutionSpeed": -9.33,
+        "lowPendingRatio": 17.06,
+        "lowReopeningRatio": 3.09,
+        "lowCriticalRatio": 7.04
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 66,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -4.24,
+        "slaCompliance": -1.84,
+        "resolutionSpeed": 11.97,
+        "lowPendingRatio": -17.32,
+        "lowReopeningRatio": 12.75,
+        "lowCriticalRatio": 2.86
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 67,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -15.77,
+        "slaCompliance": 5.1,
+        "resolutionSpeed": 6.7,
+        "lowPendingRatio": -1.71,
+        "lowReopeningRatio": -12.3,
+        "lowCriticalRatio": 9.3
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 68,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.06,
+        "slaCompliance": 11.4,
+        "resolutionSpeed": 18.62,
+        "lowPendingRatio": -1.62,
+        "lowReopeningRatio": 14.41,
+        "lowCriticalRatio": 11.82
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 69,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 10.33,
+        "slaCompliance": -7.17,
+        "resolutionSpeed": 1.66,
+        "lowPendingRatio": -13.93,
+        "lowReopeningRatio": 2.83,
+        "lowCriticalRatio": -12.86
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 70,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 2.57,
+        "slaCompliance": 14.97,
+        "resolutionSpeed": 7.56,
+        "lowPendingRatio": -5.59,
+        "lowReopeningRatio": 19.1,
+        "lowCriticalRatio": 13.63
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 71,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -14.04,
+        "slaCompliance": 6.03,
+        "resolutionSpeed": -11.43,
+        "lowPendingRatio": -8.14,
+        "lowReopeningRatio": -17.06,
+        "lowCriticalRatio": 1.57
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 72,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 4.71,
+        "slaCompliance": 2.05,
+        "resolutionSpeed": -2.81,
+        "lowPendingRatio": 8.32,
+        "lowReopeningRatio": -10.99,
+        "lowCriticalRatio": -13.11
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 73,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 4.71,
+        "slaCompliance": 12.95,
+        "resolutionSpeed": 8.59,
+        "lowPendingRatio": 8.95,
+        "lowReopeningRatio": 17.92,
+        "lowCriticalRatio": -15.61
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 74,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -14.33,
+        "slaCompliance": 0.1,
+        "resolutionSpeed": 16.63,
+        "lowPendingRatio": 3.48,
+        "lowReopeningRatio": -1.99,
+        "lowCriticalRatio": 17.86
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 75,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 8.74,
+        "slaCompliance": 15.06,
+        "resolutionSpeed": -2.8,
+        "lowPendingRatio": 13.59,
+        "lowReopeningRatio": -10.17,
+        "lowCriticalRatio": 14.28
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 76,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 14.3,
+        "slaCompliance": 10.57,
+        "resolutionSpeed": -11.13,
+        "lowPendingRatio": 6.53,
+        "lowReopeningRatio": -9.47,
+        "lowCriticalRatio": -17.39
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 77,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 4.61,
+        "slaCompliance": -12.1,
+        "resolutionSpeed": 7.33,
+        "lowPendingRatio": -16.6,
+        "lowReopeningRatio": -1.37,
+        "lowCriticalRatio": 19.28
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 78,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.18,
+        "slaCompliance": 5.03,
+        "resolutionSpeed": 6.18,
+        "lowPendingRatio": 4.16,
+        "lowReopeningRatio": -4.83,
+        "lowCriticalRatio": -1.2
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 79,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 10.28,
+        "slaCompliance": 13.92,
+        "resolutionSpeed": -5.82,
+        "lowPendingRatio": -18.4,
+        "lowReopeningRatio": -10.97,
+        "lowCriticalRatio": 16.13
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 80,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 8.54,
+        "slaCompliance": 18.97,
+        "resolutionSpeed": 15.92,
+        "lowPendingRatio": 6.81,
+        "lowReopeningRatio": 12.92,
+        "lowCriticalRatio": 15.02
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 81,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 11.52,
+        "slaCompliance": -11.26,
+        "resolutionSpeed": 9.88,
+        "lowPendingRatio": 4.76,
+        "lowReopeningRatio": 12.16,
+        "lowCriticalRatio": 19.84
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 82,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -7.64,
+        "slaCompliance": 15.4,
+        "resolutionSpeed": -18.65,
+        "lowPendingRatio": -14.02,
+        "lowReopeningRatio": 12.06,
+        "lowCriticalRatio": -19.08
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 83,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 11.56,
+        "slaCompliance": -2.23,
+        "resolutionSpeed": 3.67,
+        "lowPendingRatio": 13.64,
+        "lowReopeningRatio": 15.12,
+        "lowCriticalRatio": -0.11
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 84,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.9,
+        "slaCompliance": 4.53,
+        "resolutionSpeed": -7.57,
+        "lowPendingRatio": 15.89,
+        "lowReopeningRatio": 2.47,
+        "lowCriticalRatio": 0.4
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 85,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -3.34,
+        "slaCompliance": 3.17,
+        "resolutionSpeed": -10.54,
+        "lowPendingRatio": 1.76,
+        "lowReopeningRatio": -8.8,
+        "lowCriticalRatio": 2.02
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 86,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 8.91,
+        "slaCompliance": 16.29,
+        "resolutionSpeed": -4.49,
+        "lowPendingRatio": 10.4,
+        "lowReopeningRatio": -18.52,
+        "lowCriticalRatio": 16.72
+      },
+      "drivingInput": "Repair Quality (Low Reopening Ratio)"
+    },
+    {
+      "iteration": 87,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 16.13,
+        "slaCompliance": 6.42,
+        "resolutionSpeed": 1.37,
+        "lowPendingRatio": -7.93,
+        "lowReopeningRatio": -0.92,
+        "lowCriticalRatio": 18.57
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 88,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -0.92,
+        "slaCompliance": 8.64,
+        "resolutionSpeed": -11.82,
+        "lowPendingRatio": 4.43,
+        "lowReopeningRatio": -4.26,
+        "lowCriticalRatio": 5.77
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 89,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -10.31,
+        "slaCompliance": -6.29,
+        "resolutionSpeed": 1.73,
+        "lowPendingRatio": -6.13,
+        "lowReopeningRatio": 10.16,
+        "lowCriticalRatio": 2.82
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 90,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 5.15,
+        "slaCompliance": -2.53,
+        "resolutionSpeed": -6.21,
+        "lowPendingRatio": -19.42,
+        "lowReopeningRatio": 7.57,
+        "lowCriticalRatio": -3.14
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 91,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 14.66,
+        "slaCompliance": 6,
+        "resolutionSpeed": 13.46,
+        "lowPendingRatio": 5.95,
+        "lowReopeningRatio": -18.26,
+        "lowCriticalRatio": 17.78
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 92,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 11,
+        "slaCompliance": -5.16,
+        "resolutionSpeed": -1.19,
+        "lowPendingRatio": -16.93,
+        "lowReopeningRatio": -2.23,
+        "lowCriticalRatio": 19.97
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 93,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -0.04,
+        "slaCompliance": -6.79,
+        "resolutionSpeed": -10.83,
+        "lowPendingRatio": 10.69,
+        "lowReopeningRatio": 16.2,
+        "lowCriticalRatio": -18.99
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 94,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -17.27,
+        "slaCompliance": 17.45,
+        "resolutionSpeed": -2.68,
+        "lowPendingRatio": 0.99,
+        "lowReopeningRatio": -12.14,
+        "lowCriticalRatio": 14.7
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 95,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -6.4,
+        "slaCompliance": 2.1,
+        "resolutionSpeed": 4.22,
+        "lowPendingRatio": 7.02,
+        "lowReopeningRatio": -3.72,
+        "lowCriticalRatio": 17.59
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 96,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -17.13,
+        "slaCompliance": 14.75,
+        "resolutionSpeed": -17.34,
+        "lowPendingRatio": 18.98,
+        "lowReopeningRatio": -7.1,
+        "lowCriticalRatio": 1.72
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 97,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -2.92,
+        "slaCompliance": -11.58,
+        "resolutionSpeed": 15.12,
+        "lowPendingRatio": 2.26,
+        "lowReopeningRatio": -19.39,
+        "lowCriticalRatio": -14.82
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 98,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 0.88,
+        "slaCompliance": 16.79,
+        "resolutionSpeed": 11.84,
+        "lowPendingRatio": -15.67,
+        "lowReopeningRatio": -2.76,
+        "lowCriticalRatio": 19.21
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 99,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -17.9,
+        "slaCompliance": 14.71,
+        "resolutionSpeed": -16.98,
+        "lowPendingRatio": -17.83,
+        "lowReopeningRatio": 8.45,
+        "lowCriticalRatio": -11.13
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 100,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -12.97,
+        "slaCompliance": -17.76,
+        "resolutionSpeed": 4.36,
+        "lowPendingRatio": 1.13,
+        "lowReopeningRatio": -19.38,
+        "lowCriticalRatio": -3.11
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 101,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -0.98,
+        "slaCompliance": 3.29,
+        "resolutionSpeed": -2.41,
+        "lowPendingRatio": 16.06,
+        "lowReopeningRatio": 6.2,
+        "lowCriticalRatio": -18.84
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 102,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -9.88,
+        "slaCompliance": 15.44,
+        "resolutionSpeed": 19.01,
+        "lowPendingRatio": 7.02,
+        "lowReopeningRatio": -17.06,
+        "lowCriticalRatio": 7.17
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 103,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -19.84,
+        "slaCompliance": 1.1,
+        "resolutionSpeed": 3.53,
+        "lowPendingRatio": 1.36,
+        "lowReopeningRatio": -13.97,
+        "lowCriticalRatio": -10.24
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 104,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 7.43,
+        "slaCompliance": 19.55,
+        "resolutionSpeed": 10.5,
+        "lowPendingRatio": -8.94,
+        "lowReopeningRatio": 8.98,
+        "lowCriticalRatio": 16.77
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 105,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 12.3,
+        "slaCompliance": 6.31,
+        "resolutionSpeed": 1.28,
+        "lowPendingRatio": -10.3,
+        "lowReopeningRatio": 10.47,
+        "lowCriticalRatio": 5.49
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 106,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -2.92,
+        "slaCompliance": -3.08,
+        "resolutionSpeed": 1.44,
+        "lowPendingRatio": 8.34,
+        "lowReopeningRatio": -6.09,
+        "lowCriticalRatio": -17.48
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 107,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -9.06,
+        "slaCompliance": -11.83,
+        "resolutionSpeed": -18.52,
+        "lowPendingRatio": -9.64,
+        "lowReopeningRatio": 7.04,
+        "lowCriticalRatio": -18.58
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 108,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -18.79,
+        "slaCompliance": 2.56,
+        "resolutionSpeed": -5.85,
+        "lowPendingRatio": 14.13,
+        "lowReopeningRatio": 1.71,
+        "lowCriticalRatio": -14.03
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 109,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 9.64,
+        "slaCompliance": -5.9,
+        "resolutionSpeed": -16.27,
+        "lowPendingRatio": -5.38,
+        "lowReopeningRatio": 6.69,
+        "lowCriticalRatio": -10.98
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 110,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -16.49,
+        "slaCompliance": -3.35,
+        "resolutionSpeed": -17.43,
+        "lowPendingRatio": -9.59,
+        "lowReopeningRatio": -18.64,
+        "lowCriticalRatio": -11.26
+      },
+      "drivingInput": "Repair Quality (Low Reopening Ratio)"
+    },
+    {
+      "iteration": 111,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -13.19,
+        "slaCompliance": -9.01,
+        "resolutionSpeed": 1.39,
+        "lowPendingRatio": -15.63,
+        "lowReopeningRatio": -8.97,
+        "lowCriticalRatio": -13.15
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 112,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -0.93,
+        "slaCompliance": 6.47,
+        "resolutionSpeed": 15.36,
+        "lowPendingRatio": 6.78,
+        "lowReopeningRatio": -6.97,
+        "lowCriticalRatio": 18.78
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 113,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 3.24,
+        "slaCompliance": -11.7,
+        "resolutionSpeed": -13.09,
+        "lowPendingRatio": -1.27,
+        "lowReopeningRatio": 12.12,
+        "lowCriticalRatio": -5.62
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 114,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 10.82,
+        "slaCompliance": 15.98,
+        "resolutionSpeed": 13.84,
+        "lowPendingRatio": 5.72,
+        "lowReopeningRatio": 13.94,
+        "lowCriticalRatio": 12.27
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 115,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 16.47,
+        "slaCompliance": 17.83,
+        "resolutionSpeed": -9.64,
+        "lowPendingRatio": -1.17,
+        "lowReopeningRatio": -16.42,
+        "lowCriticalRatio": -15
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 116,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 5.25,
+        "slaCompliance": 14.91,
+        "resolutionSpeed": 5.15,
+        "lowPendingRatio": 18.29,
+        "lowReopeningRatio": 19.08,
+        "lowCriticalRatio": 5.68
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 117,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.26,
+        "slaCompliance": -10.98,
+        "resolutionSpeed": -14.05,
+        "lowPendingRatio": 15.82,
+        "lowReopeningRatio": 18.34,
+        "lowCriticalRatio": -7.41
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 118,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -15.08,
+        "slaCompliance": 19.88,
+        "resolutionSpeed": 3.44,
+        "lowPendingRatio": 13.14,
+        "lowReopeningRatio": 8.1,
+        "lowCriticalRatio": 2.82
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 119,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -2.29,
+        "slaCompliance": 3.62,
+        "resolutionSpeed": 11.56,
+        "lowPendingRatio": 8.79,
+        "lowReopeningRatio": -9.55,
+        "lowCriticalRatio": -4.35
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 120,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -5.87,
+        "slaCompliance": 12.76,
+        "resolutionSpeed": 8.99,
+        "lowPendingRatio": -16.14,
+        "lowReopeningRatio": -0.63,
+        "lowCriticalRatio": 8.26
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 121,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -12.16,
+        "slaCompliance": -17.65,
+        "resolutionSpeed": 1.95,
+        "lowPendingRatio": 0.69,
+        "lowReopeningRatio": 2.57,
+        "lowCriticalRatio": 5.47
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 122,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 9.51,
+        "slaCompliance": -1.63,
+        "resolutionSpeed": -9.78,
+        "lowPendingRatio": -16.55,
+        "lowReopeningRatio": -0.97,
+        "lowCriticalRatio": 6.05
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 123,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -4.25,
+        "slaCompliance": 14.79,
+        "resolutionSpeed": 13.35,
+        "lowPendingRatio": 13.98,
+        "lowReopeningRatio": -1.05,
+        "lowCriticalRatio": -4.75
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 124,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -8.12,
+        "slaCompliance": 19.97,
+        "resolutionSpeed": 14.77,
+        "lowPendingRatio": 10.99,
+        "lowReopeningRatio": 12.41,
+        "lowCriticalRatio": 9.3
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 125,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -11.88,
+        "slaCompliance": -19.96,
+        "resolutionSpeed": -14.89,
+        "lowPendingRatio": -15.4,
+        "lowReopeningRatio": -16.87,
+        "lowCriticalRatio": -1.98
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 126,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -19.6,
+        "slaCompliance": -5.34,
+        "resolutionSpeed": 15.97,
+        "lowPendingRatio": 18.25,
+        "lowReopeningRatio": 15.82,
+        "lowCriticalRatio": -7.79
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 127,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -12.92,
+        "slaCompliance": -13.22,
+        "resolutionSpeed": -3.71,
+        "lowPendingRatio": -3.73,
+        "lowReopeningRatio": -9.73,
+        "lowCriticalRatio": 12.28
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 128,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 19.11,
+        "slaCompliance": -6.65,
+        "resolutionSpeed": 18.48,
+        "lowPendingRatio": 15.83,
+        "lowReopeningRatio": -2.49,
+        "lowCriticalRatio": 18.03
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 129,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 2.35,
+        "slaCompliance": 5.78,
+        "resolutionSpeed": 2.54,
+        "lowPendingRatio": 2.11,
+        "lowReopeningRatio": -4.68,
+        "lowCriticalRatio": 5.73
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 130,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -6.43,
+        "slaCompliance": 17.94,
+        "resolutionSpeed": 16.65,
+        "lowPendingRatio": -5.51,
+        "lowReopeningRatio": 18.61,
+        "lowCriticalRatio": -11.57
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 131,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 1.16,
+        "slaCompliance": -4.37,
+        "resolutionSpeed": -7.89,
+        "lowPendingRatio": 2.21,
+        "lowReopeningRatio": -6.09,
+        "lowCriticalRatio": -1.96
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 132,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -0.11,
+        "slaCompliance": 16.55,
+        "resolutionSpeed": 12.72,
+        "lowPendingRatio": -4.79,
+        "lowReopeningRatio": -16.34,
+        "lowCriticalRatio": 13.24
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 133,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 9,
+        "slaCompliance": -11.42,
+        "resolutionSpeed": -11.41,
+        "lowPendingRatio": 2.67,
+        "lowReopeningRatio": -5.57,
+        "lowCriticalRatio": 12.38
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 134,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -2.21,
+        "slaCompliance": 14.15,
+        "resolutionSpeed": 6.55,
+        "lowPendingRatio": -6.14,
+        "lowReopeningRatio": 13.88,
+        "lowCriticalRatio": -6.65
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 135,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 7.98,
+        "slaCompliance": -6.77,
+        "resolutionSpeed": -7.46,
+        "lowPendingRatio": -15.07,
+        "lowReopeningRatio": 14.71,
+        "lowCriticalRatio": -0.52
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 136,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -9.02,
+        "slaCompliance": -16.26,
+        "resolutionSpeed": 5.01,
+        "lowPendingRatio": -3.85,
+        "lowReopeningRatio": -1.19,
+        "lowCriticalRatio": 6.57
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 137,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -7.29,
+        "slaCompliance": -11.61,
+        "resolutionSpeed": -9.49,
+        "lowPendingRatio": 17.62,
+        "lowReopeningRatio": -13.18,
+        "lowCriticalRatio": 3.57
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 138,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -0.68,
+        "slaCompliance": 16.01,
+        "resolutionSpeed": 12.56,
+        "lowPendingRatio": 5.14,
+        "lowReopeningRatio": -16.7,
+        "lowCriticalRatio": -8.42
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 139,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -3.19,
+        "slaCompliance": 9.17,
+        "resolutionSpeed": 12.84,
+        "lowPendingRatio": 14.59,
+        "lowReopeningRatio": 18.57,
+        "lowCriticalRatio": -2.79
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 140,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 10.12,
+        "slaCompliance": 0.61,
+        "resolutionSpeed": -4.59,
+        "lowPendingRatio": -8.16,
+        "lowReopeningRatio": 18.11,
+        "lowCriticalRatio": 17.25
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 141,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -14.12,
+        "slaCompliance": -0.89,
+        "resolutionSpeed": -1.93,
+        "lowPendingRatio": -1.18,
+        "lowReopeningRatio": -0.78,
+        "lowCriticalRatio": -18.91
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 142,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 11.48,
+        "slaCompliance": 1.62,
+        "resolutionSpeed": -7.46,
+        "lowPendingRatio": 14.75,
+        "lowReopeningRatio": -1.02,
+        "lowCriticalRatio": -3.84
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 143,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -11.85,
+        "slaCompliance": 2.11,
+        "resolutionSpeed": 19.29,
+        "lowPendingRatio": -8.12,
+        "lowReopeningRatio": -18.75,
+        "lowCriticalRatio": 10.18
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 144,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 16.62,
+        "slaCompliance": -12.22,
+        "resolutionSpeed": 0.37,
+        "lowPendingRatio": -8.73,
+        "lowReopeningRatio": -16.76,
+        "lowCriticalRatio": 12.73
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 145,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -14.28,
+        "slaCompliance": -1.75,
+        "resolutionSpeed": -15.81,
+        "lowPendingRatio": -12.5,
+        "lowReopeningRatio": -0.13,
+        "lowCriticalRatio": 19.68
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 146,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -2.63,
+        "slaCompliance": 16.11,
+        "resolutionSpeed": 0.73,
+        "lowPendingRatio": 0.58,
+        "lowReopeningRatio": -17.08,
+        "lowCriticalRatio": -2.94
+      },
+      "drivingInput": "Repair Quality (Low Reopening Ratio)"
+    },
+    {
+      "iteration": 147,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -5.32,
+        "slaCompliance": 13.57,
+        "resolutionSpeed": -5.96,
+        "lowPendingRatio": -1.09,
+        "lowReopeningRatio": -6.85,
+        "lowCriticalRatio": 0.31
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 148,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -1.38,
+        "slaCompliance": 5.62,
+        "resolutionSpeed": 13.82,
+        "lowPendingRatio": -11.36,
+        "lowReopeningRatio": -14.52,
+        "lowCriticalRatio": -7.46
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 149,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -18.79,
+        "slaCompliance": 14.77,
+        "resolutionSpeed": -12.57,
+        "lowPendingRatio": -17.62,
+        "lowReopeningRatio": -4.51,
+        "lowCriticalRatio": 6.88
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 150,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 0.8,
+        "slaCompliance": 18.44,
+        "resolutionSpeed": 15.32,
+        "lowPendingRatio": -6.59,
+        "lowReopeningRatio": 16.51,
+        "lowCriticalRatio": 15.46
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 151,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 17.55,
+        "slaCompliance": 4.08,
+        "resolutionSpeed": -15.61,
+        "lowPendingRatio": 15.78,
+        "lowReopeningRatio": -13.04,
+        "lowCriticalRatio": -15.47
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 152,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -17.08,
+        "slaCompliance": 11.33,
+        "resolutionSpeed": 2.73,
+        "lowPendingRatio": 1.55,
+        "lowReopeningRatio": 9.16,
+        "lowCriticalRatio": -8.13
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 153,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.45,
+        "slaCompliance": -9.07,
+        "resolutionSpeed": -9.52,
+        "lowPendingRatio": -15.43,
+        "lowReopeningRatio": -4.45,
+        "lowCriticalRatio": -11.09
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 154,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 15.32,
+        "slaCompliance": 17.87,
+        "resolutionSpeed": -19.97,
+        "lowPendingRatio": 18.69,
+        "lowReopeningRatio": -4.31,
+        "lowCriticalRatio": 11.39
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 155,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 1.89,
+        "slaCompliance": 5.08,
+        "resolutionSpeed": 1.56,
+        "lowPendingRatio": 6.97,
+        "lowReopeningRatio": -15.21,
+        "lowCriticalRatio": 9.46
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 156,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 9.8,
+        "slaCompliance": 6.89,
+        "resolutionSpeed": 10.35,
+        "lowPendingRatio": -17.37,
+        "lowReopeningRatio": -7.91,
+        "lowCriticalRatio": 11.35
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 157,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 11.57,
+        "slaCompliance": 2.17,
+        "resolutionSpeed": -1.07,
+        "lowPendingRatio": -9.71,
+        "lowReopeningRatio": -11.57,
+        "lowCriticalRatio": -3.02
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 158,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -18.6,
+        "slaCompliance": 11.93,
+        "resolutionSpeed": 19.11,
+        "lowPendingRatio": -7.63,
+        "lowReopeningRatio": 18.04,
+        "lowCriticalRatio": -7.67
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 159,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -5.34,
+        "slaCompliance": 15.84,
+        "resolutionSpeed": -14.97,
+        "lowPendingRatio": -4.41,
+        "lowReopeningRatio": 6.13,
+        "lowCriticalRatio": 16.22
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 160,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 7.86,
+        "slaCompliance": -15.68,
+        "resolutionSpeed": -6.55,
+        "lowPendingRatio": 18.66,
+        "lowReopeningRatio": -16.27,
+        "lowCriticalRatio": -1.01
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 161,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -17.1,
+        "slaCompliance": -16.74,
+        "resolutionSpeed": -11.75,
+        "lowPendingRatio": 0.64,
+        "lowReopeningRatio": -11.94,
+        "lowCriticalRatio": -3.84
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 162,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 13.4,
+        "slaCompliance": 1.59,
+        "resolutionSpeed": 7.84,
+        "lowPendingRatio": -2.72,
+        "lowReopeningRatio": -18,
+        "lowCriticalRatio": 1.96
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 163,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -11.97,
+        "slaCompliance": 2.66,
+        "resolutionSpeed": 16.66,
+        "lowPendingRatio": -8.05,
+        "lowReopeningRatio": -17.65,
+        "lowCriticalRatio": 13.15
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 164,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -15.67,
+        "slaCompliance": 2.17,
+        "resolutionSpeed": -19.07,
+        "lowPendingRatio": 18.38,
+        "lowReopeningRatio": 19.77,
+        "lowCriticalRatio": 14.05
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 165,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 13.39,
+        "slaCompliance": -14.96,
+        "resolutionSpeed": 6.13,
+        "lowPendingRatio": -7.39,
+        "lowReopeningRatio": -2.2,
+        "lowCriticalRatio": -4.81
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 166,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -13.35,
+        "slaCompliance": 1.62,
+        "resolutionSpeed": 14.74,
+        "lowPendingRatio": -2.27,
+        "lowReopeningRatio": -17.52,
+        "lowCriticalRatio": 10.08
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 167,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 12.16,
+        "slaCompliance": -4.76,
+        "resolutionSpeed": 4.91,
+        "lowPendingRatio": -14.41,
+        "lowReopeningRatio": -2.07,
+        "lowCriticalRatio": -15.03
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 168,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 8.23,
+        "slaCompliance": 13.88,
+        "resolutionSpeed": 7.27,
+        "lowPendingRatio": -13.74,
+        "lowReopeningRatio": 9.74,
+        "lowCriticalRatio": -0.07
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 169,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -6.81,
+        "slaCompliance": -17.17,
+        "resolutionSpeed": 2.2,
+        "lowPendingRatio": 2.77,
+        "lowReopeningRatio": -1.53,
+        "lowCriticalRatio": 19.69
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 170,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 10.38,
+        "slaCompliance": -17.67,
+        "resolutionSpeed": 5.05,
+        "lowPendingRatio": -9.12,
+        "lowReopeningRatio": 0.75,
+        "lowCriticalRatio": 5.89
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 171,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -18.38,
+        "slaCompliance": 12.06,
+        "resolutionSpeed": 3.41,
+        "lowPendingRatio": 19.12,
+        "lowReopeningRatio": 5.1,
+        "lowCriticalRatio": 16.74
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 172,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 15.1,
+        "slaCompliance": 15.48,
+        "resolutionSpeed": 15.4,
+        "lowPendingRatio": -14.78,
+        "lowReopeningRatio": -1.78,
+        "lowCriticalRatio": -8.46
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 173,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 11.53,
+        "slaCompliance": -0.97,
+        "resolutionSpeed": 0.2,
+        "lowPendingRatio": 7.71,
+        "lowReopeningRatio": 15.82,
+        "lowCriticalRatio": -2.1
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 174,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -4.32,
+        "slaCompliance": -6.39,
+        "resolutionSpeed": -0.22,
+        "lowPendingRatio": -2.96,
+        "lowReopeningRatio": -12.29,
+        "lowCriticalRatio": -0.13
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 175,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 9.42,
+        "slaCompliance": 14.38,
+        "resolutionSpeed": 18.66,
+        "lowPendingRatio": -5.15,
+        "lowReopeningRatio": -2.69,
+        "lowCriticalRatio": -14.81
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 176,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -6.86,
+        "slaCompliance": 4.12,
+        "resolutionSpeed": 12.21,
+        "lowPendingRatio": -12.43,
+        "lowReopeningRatio": -12.07,
+        "lowCriticalRatio": 16.03
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 177,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 3.16,
+        "slaCompliance": -9.67,
+        "resolutionSpeed": 8.24,
+        "lowPendingRatio": 18.82,
+        "lowReopeningRatio": -9.77,
+        "lowCriticalRatio": 12.45
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 178,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -12.53,
+        "slaCompliance": 4.3,
+        "resolutionSpeed": -9.23,
+        "lowPendingRatio": 9.93,
+        "lowReopeningRatio": -10.86,
+        "lowCriticalRatio": -15.15
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 179,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -6.74,
+        "slaCompliance": 14.84,
+        "resolutionSpeed": 18.73,
+        "lowPendingRatio": 15.43,
+        "lowReopeningRatio": -10.29,
+        "lowCriticalRatio": -9.4
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 180,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -7.19,
+        "slaCompliance": 15.22,
+        "resolutionSpeed": -10.83,
+        "lowPendingRatio": -2.91,
+        "lowReopeningRatio": 18.69,
+        "lowCriticalRatio": -9.94
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 181,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -2.1,
+        "slaCompliance": 10.06,
+        "resolutionSpeed": -17.81,
+        "lowPendingRatio": 13.35,
+        "lowReopeningRatio": -13.31,
+        "lowCriticalRatio": -10.42
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 182,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 8.82,
+        "slaCompliance": -12.04,
+        "resolutionSpeed": -0.17,
+        "lowPendingRatio": -4.12,
+        "lowReopeningRatio": 6.71,
+        "lowCriticalRatio": 13.08
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 183,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -0.41,
+        "slaCompliance": -5.24,
+        "resolutionSpeed": -1.48,
+        "lowPendingRatio": -14.26,
+        "lowReopeningRatio": -16.05,
+        "lowCriticalRatio": -18.11
+      },
+      "drivingInput": "Repair Quality (Low Reopening Ratio)"
+    },
+    {
+      "iteration": 184,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -7.26,
+        "slaCompliance": -4.23,
+        "resolutionSpeed": -2.26,
+        "lowPendingRatio": 0.19,
+        "lowReopeningRatio": 1.6,
+        "lowCriticalRatio": -13.84
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 185,
+      "spearman": 0.993921,
+      "deltasPct": {
+        "resolutionRate": -0.45,
+        "slaCompliance": -9.85,
+        "resolutionSpeed": 9.48,
+        "lowPendingRatio": 4.19,
+        "lowReopeningRatio": 19,
+        "lowCriticalRatio": -5.52
+      },
+      "drivingInput": "Resolution Speed"
+    },
+    {
+      "iteration": 186,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -18.94,
+        "slaCompliance": -13.17,
+        "resolutionSpeed": 2.06,
+        "lowPendingRatio": 7.38,
+        "lowReopeningRatio": -13.25,
+        "lowCriticalRatio": -19.06
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 187,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -1.6,
+        "slaCompliance": -15.58,
+        "resolutionSpeed": 19.39,
+        "lowPendingRatio": -8.66,
+        "lowReopeningRatio": -11.75,
+        "lowCriticalRatio": -15.96
+      },
+      "drivingInput": "SLA Compliance"
+    },
+    {
+      "iteration": 188,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 15.31,
+        "slaCompliance": 9.77,
+        "resolutionSpeed": -17.76,
+        "lowPendingRatio": 17.11,
+        "lowReopeningRatio": 1.74,
+        "lowCriticalRatio": 2.48
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 189,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -5.83,
+        "slaCompliance": 11.89,
+        "resolutionSpeed": 4.28,
+        "lowPendingRatio": 13.53,
+        "lowReopeningRatio": 7.87,
+        "lowCriticalRatio": -5.47
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 190,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -6.71,
+        "slaCompliance": 15.45,
+        "resolutionSpeed": 5.04,
+        "lowPendingRatio": -10.07,
+        "lowReopeningRatio": -18.26,
+        "lowCriticalRatio": 17.43
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 191,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -1.49,
+        "slaCompliance": -12.27,
+        "resolutionSpeed": -6.73,
+        "lowPendingRatio": 19.77,
+        "lowReopeningRatio": -3.19,
+        "lowCriticalRatio": 4.58
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 192,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -18.67,
+        "slaCompliance": 11.04,
+        "resolutionSpeed": -10.87,
+        "lowPendingRatio": 5.08,
+        "lowReopeningRatio": -9.8,
+        "lowCriticalRatio": -2.14
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 193,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": -11.19,
+        "slaCompliance": 17.59,
+        "resolutionSpeed": 16.69,
+        "lowPendingRatio": 13.98,
+        "lowReopeningRatio": -4.67,
+        "lowCriticalRatio": 10.91
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 194,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 15.12,
+        "slaCompliance": 0.62,
+        "resolutionSpeed": -16.1,
+        "lowPendingRatio": -16.08,
+        "lowReopeningRatio": 15.74,
+        "lowCriticalRatio": -0.09
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 195,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": -14.43,
+        "slaCompliance": 9.7,
+        "resolutionSpeed": -9.4,
+        "lowPendingRatio": -3.47,
+        "lowReopeningRatio": 3.3,
+        "lowCriticalRatio": -13.99
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 196,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 18.31,
+        "slaCompliance": 17.8,
+        "resolutionSpeed": -7.97,
+        "lowPendingRatio": 1.9,
+        "lowReopeningRatio": -3.52,
+        "lowCriticalRatio": 10.43
+      },
+      "drivingInput": "Resolution Rate"
+    },
+    {
+      "iteration": 197,
+      "spearman": 1,
+      "deltasPct": {
+        "resolutionRate": 7.2,
+        "slaCompliance": 16.22,
+        "resolutionSpeed": -19.89,
+        "lowPendingRatio": -13.94,
+        "lowReopeningRatio": 7.7,
+        "lowCriticalRatio": 19.9
+      },
+      "drivingInput": "Hazard Load (Low Critical Ratio)"
+    },
+    {
+      "iteration": 198,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 3.29,
+        "slaCompliance": -5.13,
+        "resolutionSpeed": 7.46,
+        "lowPendingRatio": 13.95,
+        "lowReopeningRatio": -5.64,
+        "lowCriticalRatio": -14.39
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 199,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 10.3,
+        "slaCompliance": 0.54,
+        "resolutionSpeed": -2.37,
+        "lowPendingRatio": 12.53,
+        "lowReopeningRatio": 13.19,
+        "lowCriticalRatio": 4.66
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    },
+    {
+      "iteration": 200,
+      "spearman": 0.996965,
+      "deltasPct": {
+        "resolutionRate": 4.65,
+        "slaCompliance": -4.76,
+        "resolutionSpeed": -5.07,
+        "lowPendingRatio": 13.71,
+        "lowReopeningRatio": 10.95,
+        "lowCriticalRatio": -1.13
+      },
+      "drivingInput": "Backlog Control (Low Pending Ratio)"
+    }
+  ]
+}

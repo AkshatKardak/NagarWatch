@@ -13,6 +13,9 @@
     "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
     "dev:server": "npm run dev --prefix server",
     "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "eval:sensitivity": "npm run eval:sensitivity --prefix server",
+    "docs:ward-health": "npm run docs:ward-health --prefix server",
     "postinstall": "npm install --prefix server && npm install --prefix client"
   },
   "keywords": [

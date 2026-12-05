@@ -24,6 +24,14 @@ import {
 } from "@/components/ui/dialog";
 import { analyticsApi } from "@/lib/api";
 
+export interface WardHealthBreakdownItem {
+  input: string;
+  raw: number;
+  normalised: number;
+  weight: number;
+  contribution: number;
+}
+
 export interface WardHealthData {
   wardId: string;
   wardName: string;
@@ -37,6 +45,7 @@ export interface WardHealthData {
   criticalComplaints: number;
   reopenedComplaints: number;
   topCategories: { category: string; count: number }[];
+  breakdown?: WardHealthBreakdownItem[];
   explanation: {
     positives: string[];
     needsAttention: string[];
@@ -228,6 +237,39 @@ export function WardHealthOverview() {
                         {c.category}: {c.count} complaints
                       </Badge>
                     ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Arithmetic Breakdown */}
+              {selectedWard.breakdown && selectedWard.breakdown.length > 0 && (
+                <div className="pt-2 border-t border-slate-100">
+                  <span className="text-xs font-bold text-slate-600 block mb-1.5">
+                    Score Arithmetic Breakdown:
+                  </span>
+                  <div className="overflow-x-auto rounded-lg border border-slate-200">
+                    <table className="w-full text-[11px] text-left">
+                      <thead className="bg-slate-50 text-slate-600 font-semibold">
+                        <tr>
+                          <th className="px-2 py-1.5">Input</th>
+                          <th className="px-2 py-1.5 text-right">Raw</th>
+                          <th className="px-2 py-1.5 text-right">Norm</th>
+                          <th className="px-2 py-1.5 text-right">Weight</th>
+                          <th className="px-2 py-1.5 text-right">Pts</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-100">
+                        {selectedWard.breakdown.map((row, idx) => (
+                          <tr key={idx}>
+                            <td className="px-2 py-1 font-medium text-slate-800">{row.input}</td>
+                            <td className="px-2 py-1 text-right text-slate-600">{row.raw}</td>
+                            <td className="px-2 py-1 text-right text-slate-600">{row.normalised}</td>
+                            <td className="px-2 py-1 text-right text-slate-600">{row.weight}</td>
+                            <td className="px-2 py-1 text-right font-bold text-slate-900">{row.contribution}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
                   </div>
                 </div>
               )}

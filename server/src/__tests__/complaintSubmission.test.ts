@@ -1,6 +1,7 @@
 import request from "supertest";
 import app from "../index";
 import { Complaint } from "../models/Complaint";
+import { computeWorkingDurationMs } from "../services/slaService";
 import { setupMemoryDB, teardownMemoryDB, clearDB, createTestUser } from "./helpers/testDb";
 
 describe("Flow 1: Complaint Submission & Validation API", () => {
@@ -126,11 +127,13 @@ describe("Flow 1: Complaint Submission & Validation API", () => {
     expect(created.location.address).toBe(payload.address);
     expect(created.location.landmark).toBe(payload.landmark);
 
-    // SLA deadline should be dynamically set in the future (garbage SLA is 48 hours)
+    // SLA deadline should be dynamically set in the future (garbage SLA is 48 working hours,
+    // rolling over weekends & public holidays)
     const deadlineTime = new Date(created.sla.deadline).getTime();
     expect(deadlineTime).toBeGreaterThan(beforeTime);
-    const diffHours = (deadlineTime - beforeTime) / (1000 * 3600);
-    expect(Math.round(diffHours)).toBe(48);
+    const workingHours =
+      computeWorkingDurationMs(new Date(beforeTime), new Date(deadlineTime)) / (1000 * 3600);
+    expect(Math.round(workingHours)).toBe(48);
 
     // Initial status history
     expect(created.statusHistory).toHaveLength(1);

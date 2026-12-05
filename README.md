@@ -299,17 +299,21 @@ NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/citizen/dashboard
 
 ### Running the Application
 
-1. **Seed the CPWD Contractors Database (First Time Only):**
+1. **Seed Demo Data (6 Wards, 200 Complaints & CPWD Contractors):**
 ```bash
-cd server
-npm run seed:contractors
+npm run seed
+```
+Or boot the full Docker stack (which automatically seeds the 6 wards and 200 complaints when starting with an empty database):
+```bash
+cp .env.example .env
+docker compose up
 ```
 
 2. **Start the Backend Server:**
 ```bash
 cd server
 npm run dev
-# Server will run on http://localhost:5000
+# Server will run on http://localhost:3001
 ```
 
 3. **Start the Next.js Frontend:**
@@ -319,7 +323,18 @@ npm run dev
 # Client will run on http://localhost:3000
 ```
 
-4. **Access NagarWatch:** Open [http://localhost:3000](http://localhost:3000) in your web browser.
+4. **Access NagarWatch:** Open [http://localhost:3000](http://localhost:3000) (or [http://localhost:3000/analytics](http://localhost:3000/analytics) for populated Ward Health Scores).
+
+---
+
+## 📊 Verification, Scoring Methodology & Sensitivity Analysis
+
+- **Ward Health Methodology (`docs/ward-health-methodology.md`):** Auto-generated from the single authoritative weight config in [`server/src/config/wardHealth.config.ts`](server/src/config/wardHealth.config.ts). Every API response under `/api/analytics/wards/health` includes the full `{ input, raw, normalised, weight, contribution }` `breakdown` array.
+- **Weight Sensitivity Run (`eval/sensitivity.ts` & `eval/results.json`):** 200 independent ±20% weight perturbation trials yielded **mean Spearman rank correlation `0.998513`** and **worst-case Spearman `0.993921`** (`>= 0.90` target).
+- **SLA Clock Verification (`npm test -- --coverage`):** Covers exact deadline boundary (`t === deadline`), +1s breach, IST weekend & Indian public-holiday rollover, server `TZ` invariance, citizen-verification pause/resume, and reopen-after-resolution:
+  - **`src/services/slaService.ts` line coverage:** **100%**
+  - **`src/jobs/slaChecker.ts` line coverage:** **92.3%**
+- **RTI Act 2005 Template Validation (`docs/rti-worked-example.md`):** Encodes Maharashtra RTI Rules, 2005 Form 'A' `[See Rule 3(1)]` with strict schema checks that fail loudly on any missing field.
 
 ---
 

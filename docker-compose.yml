@@ -47,6 +47,7 @@ services:
       - REDIS_TCP_URL=redis://redis:6379
       - CLIENT_URL=http://localhost:3000
       - FRONTEND_URL=http://localhost:3000
+      - AUTO_SEED_DEMO=true
     depends_on:
       mongodb:
         condition: service_healthy

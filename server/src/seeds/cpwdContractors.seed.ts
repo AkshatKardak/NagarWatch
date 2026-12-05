@@ -201,7 +201,7 @@ export async function seedCPWDContractors(): Promise<{ total: number; created: n
 
   const apiUrl = process.env.CPWD_DATA_API || "https://opendata.best/api/v1/in_cpwd_enlisted_contractors";
   try {
-    const res = await fetch(apiUrl, { method: "GET" });
+    const res = await fetch(apiUrl, { method: "GET", signal: AbortSignal.timeout(2500) });
     if (res.ok) {
       const json = (await res.json()) as any;
       const list = Array.isArray(json) ? json : json.data || json.results || [];

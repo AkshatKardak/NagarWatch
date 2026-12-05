@@ -10,7 +10,10 @@
     "postbuild": "echo 'Build completed successfully!'",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "seed": "ts-node --project ../seed/tsconfig.json --transpile-only ../seed/seed.ts",
+    "docs:ward-health": "ts-node --project tsconfig.json src/scripts/generateWardHealthDoc.ts",
+    "eval:sensitivity": "ts-node --project ../seed/tsconfig.json ../eval/sensitivity.ts"
   },
   "keywords": [],
   "author": "",

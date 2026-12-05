@@ -65,6 +65,10 @@ export interface IComplaint {
     warningEmailSent: boolean;
     escalationLevel: number;
     escalationLog: { level: number; escalatedAt: Date; reason: string }[];
+    paused?: boolean;
+    pausedAt?: Date;
+    pausedRemainingMs?: number;
+    totalPausedMs?: number;
   };
   statusHistory: { status: string; updatedBy: Types.ObjectId; updatedAt: Date; note: string }[];
   citizenFeedback?: ICitizenFeedback;
@@ -227,6 +231,10 @@ const complaintSchema = new Schema<IComplaint>(
       warningEmailSent: { type: Boolean, default: false },
       escalationLevel: { type: Number, default: 0 },
       escalationLog: { type: [escalationLogSchema], default: [] },
+      paused: { type: Boolean, default: false },
+      pausedAt: { type: Date },
+      pausedRemainingMs: { type: Number },
+      totalPausedMs: { type: Number, default: 0 },
     },
     statusHistory: { type: [statusHistorySchema], default: [] },
     citizenFeedback: { type: citizenFeedbackSchema },

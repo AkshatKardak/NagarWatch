@@ -148,6 +148,27 @@ async function bootstrap(): Promise<void> {
     .then((m) => m.seedCPWDDebarredContractors())
     .catch((err) => console.warn("CPWD debarred seeding skipped:", err?.message || err));
 
+  if (process.env.AUTO_SEED_DEMO === "true") {
+    void (async () => {
+      try {
+        const [{ Ward }, { Complaint }, { runDemoSeed }] = await Promise.all([
+          import("./models/Ward"),
+          import("./models/Complaint"),
+          import("./seeds/demoComplaints.seed"),
+        ]);
+        const [wards, complaints] = await Promise.all([
+          Ward.countDocuments(),
+          Complaint.countDocuments(),
+        ]);
+        if (wards === 0 && complaints === 0) {
+          await runDemoSeed({ reset: false });
+        }
+      } catch (err: any) {
+        console.warn("Demo seeding skipped:", err?.message || err);
+      }
+    })();
+  }
+
   server.listen(PORT, () => {
     console.log(`NagarWatch server running on port ${PORT}`);
   });
