@@ -13,21 +13,21 @@ const ROLES = [
     id: "citizen" as const,
     label: "Citizen",
     icon: Users,
-    description: "Report & track issues",
+    description: "Report & track",
     activeColor: "#D95D0F",
   },
   {
     id: "authority" as const,
     label: "Authority",
     icon: Shield,
-    description: "Ward officer triage",
+    description: "Ward triage",
     activeColor: "#10B981",
   },
   {
     id: "contractor" as const,
     label: "Contractor",
     icon: HardHat,
-    description: "Field work orders",
+    description: "Field orders",
     activeColor: "#3B82F6",
   },
   {
@@ -82,7 +82,7 @@ export default function SignUpPage() {
         </div>
 
         {/* Body */}
-        <div className="p-5 sm:p-6 space-y-5">
+        <div className="p-5 sm:p-6 space-y-4">
           {/* Step 1: Full Name */}
           <div className="space-y-1.5">
             <label
@@ -104,7 +104,7 @@ export default function SignUpPage() {
           </div>
 
           {/* Step 2: Role selection */}
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             <div className="flex items-center justify-between gap-2">
               <span className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-slate-600">
                 <span className="text-[10px] font-mono-num text-[#D95D0F]">02</span>
@@ -115,7 +115,7 @@ export default function SignUpPage() {
               </span>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 items-stretch">
               {ROLES.map((role) => {
                 const Icon = role.icon;
                 const active = selectedRole === role.id;
@@ -159,7 +159,7 @@ export default function SignUpPage() {
                     >
                       {role.label}
                     </span>
-                    <span className="text-[9px] leading-tight text-slate-500 line-clamp-1">
+                    <span className="text-[9px] leading-tight text-slate-500 line-clamp-2 min-h-[22px]">
                       {role.description}
                     </span>
                   </button>
@@ -175,12 +175,13 @@ export default function SignUpPage() {
             </div>
           </div>
 
-          {/* Hairline divider */}
-          <div className="border-t border-[#ECE7DE]">
-            <p className="flex items-center gap-2 mt-3 text-[11px] font-semibold uppercase tracking-wider text-slate-600">
+          {/* Single-row hairline divider */}
+          <div className="flex items-center gap-3">
+            <span className="flex items-center gap-2 shrink-0 text-[11px] font-semibold uppercase tracking-wider text-slate-600">
               <span className="text-[10px] font-mono-num text-[#D95D0F]">03</span>
               <span>3. Account Credentials</span>
-            </p>
+            </span>
+            <div className="h-px flex-1 bg-[#ECE7DE]" />
           </div>
 
           {/* Clerk Component Form */}

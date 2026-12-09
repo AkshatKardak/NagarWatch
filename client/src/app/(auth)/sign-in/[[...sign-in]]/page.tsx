@@ -21,21 +21,21 @@ export default function SignInPage() {
       id: "citizen",
       icon: Users,
       label: "Citizen",
-      desc: "Report & track issues",
+      desc: "Report & track",
       activeColor: "#D95D0F",
     },
     {
       id: "authority",
       icon: Shield,
       label: "Authority",
-      desc: "Ward triage & SLA",
+      desc: "Ward triage",
       activeColor: "#10B981",
     },
     {
       id: "contractor",
       icon: HardHat,
       label: "Contractor",
-      desc: "Field work orders",
+      desc: "Field orders",
       activeColor: "#3B82F6",
     },
     {
@@ -104,7 +104,7 @@ export default function SignInPage() {
         </div>
 
         {/* Body */}
-        <div className="p-5 sm:p-6 space-y-5">
+        <div className="p-5 sm:p-6 space-y-4">
           {/* Role selector */}
           <div className="space-y-2.5">
             <div className="flex items-center justify-between gap-2">
@@ -114,7 +114,7 @@ export default function SignInPage() {
               </span>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 items-stretch">
               {roles.map((role) => {
                 const Icon = role.icon;
                 const active = selectedRole === role.id;
@@ -158,7 +158,7 @@ export default function SignInPage() {
                     >
                       {role.label}
                     </span>
-                    <span className="text-[9px] leading-tight text-slate-500 line-clamp-1">
+                    <span className="text-[9px] leading-tight text-slate-500 line-clamp-2 min-h-[22px]">
                       {role.desc}
                     </span>
                   </button>
@@ -167,9 +167,10 @@ export default function SignInPage() {
             </div>
           </div>
 
-          {/* Hairline divider */}
-          <div className="border-t border-[#ECE7DE]">
-            <p className="label-micro mt-3">SIGN IN CREDENTIALS</p>
+          {/* Single-row hairline divider */}
+          <div className="flex items-center gap-3">
+            <span className="label-micro shrink-0">SIGN IN CREDENTIALS</span>
+            <div className="h-px flex-1 bg-[#ECE7DE]" />
           </div>
 
           {/* Admin Demo Fast Bypass */}

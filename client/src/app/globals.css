@@ -269,3 +269,11 @@
   }
 }
 
+.cl-card,
+.cl-cardBox,
+.cl-rootBox {
+  box-shadow: none !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+

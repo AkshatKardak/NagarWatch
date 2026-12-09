@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: ["**"]
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   backend:
     name: Backend CI (API, Types, Lint & Jest Coverage)
@@ -77,6 +81,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
+      CI: true
       NODE_ENV: production
       NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: pk_test_placeholder_for_ci
       CLERK_SECRET_KEY: sk_test_placeholder_for_ci
@@ -109,6 +114,10 @@ jobs:
       - name: Verify TypeScript types (tsc --noEmit)
         working-directory: client
         run: npx tsc --noEmit
+
+      - name: Run frontend test suite (Vitest)
+        working-directory: client
+        run: npm test
 
       - name: Build Next.js production bundle (next build)
         working-directory: client
