@@ -271,7 +271,7 @@
 
 /* Clerk form must fill the auth docket card */
 .cl-rootBox, .cl-cardBox, .cl-card, .cl-main, .cl-form, .cl-formContainer,
-.cl-socialButtons, .cl-socialButtonsBlock, .cl-dividerRow, .cl-formFieldRow,
+.cl-socialButtons, .cl-socialButtonsRoot, .cl-dividerRow, .cl-formFieldRow,
 .cl-formField, .cl-formButtonPrimary, .cl-otpCodeField, .cl-alert,
 .cl-identityPreview, .cl-footer {
   width: 100% !important;
@@ -287,6 +287,17 @@
   justify-content: flex-start !important;
   padding: 0 !important;
 }
-.cl-card { box-shadow: none !important; border: 0 !important; background: transparent !important; }
+.cl-cardBox {
+  box-shadow: none !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+.cl-card {
+  box-shadow: none !important;
+  border: 0 !important;
+  background: transparent !important;
+  text-align: left !important;
+  padding: 0 !important;
+}
 .cl-formFieldInput, .cl-socialButtonsBlockButton { box-sizing: border-box !important; }
 
