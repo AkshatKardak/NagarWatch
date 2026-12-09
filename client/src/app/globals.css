@@ -238,3 +238,34 @@
   z-index: 2 !important;
 }
 
+@layer utilities {
+  .font-mono-num {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  .rule-accent {
+    border-left: 3px solid var(--primary);
+  }
+  .paper {
+    background-color: #FFFFFF;
+    border: 1px solid #ECE7DE;
+  }
+  .label-micro {
+    font-size: 10px;
+    line-height: 1.2;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #6B7280;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
