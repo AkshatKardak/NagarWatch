@@ -19,8 +19,7 @@ export const authAppearance: ClerkAppearance = {
   } as NonNullable<ClerkAppearance>["variables"],
   elements: {
     rootBox: "w-full",
-    cardBox: "!shadow-none !border-0 !ring-0 !bg-transparent !p-0 !m-0 !w-full !max-w-none",
-    card: "!shadow-none !border-0 !ring-0 !bg-transparent !p-0 !w-full !max-w-none",
+    card: "!shadow-none !border-0 !bg-transparent",
     header: "!hidden",
     headerTitle: "!hidden",
     headerSubtitle: "!hidden",
@@ -36,7 +35,7 @@ export const authAppearance: ClerkAppearance = {
       "!rounded-lg !border !border-[#ECE7DE] !bg-white !text-slate-900 !placeholder-slate-400 focus:!border-[#D95D0F] focus:!ring-2 focus:!ring-[#D95D0F]/20 !text-sm !py-2.5 !px-3.5 !min-h-[44px] !transition-colors",
     formFieldInputShowPasswordButton: "!text-slate-400 hover:!text-slate-700",
     formButtonPrimary:
-      "!w-full !rounded-lg !py-3 !text-[13px] !font-semibold !normal-case !bg-[#D95D0F] hover:!bg-[#B94E0C] !text-white !shadow-none !transition-colors",
+      "!w-full !rounded-lg !py-3 !px-4 !gap-2 !text-[13px] !font-semibold !normal-case !bg-[#D95D0F] hover:!bg-[#B94E0C] !text-white !shadow-none !transition-colors",
     formButtonReset: "!text-slate-500 hover:!text-slate-800",
     dividerLine: "!bg-[#ECE7DE]",
     dividerText: "!text-slate-400 !text-[10px] !font-semibold !uppercase !tracking-widest",

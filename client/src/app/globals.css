@@ -269,11 +269,24 @@
   }
 }
 
-.cl-card,
-.cl-cardBox,
-.cl-rootBox {
-  box-shadow: none !important;
-  border: 0 !important;
-  background: transparent !important;
+/* Clerk form must fill the auth docket card */
+.cl-rootBox, .cl-cardBox, .cl-card, .cl-main, .cl-form, .cl-formContainer,
+.cl-socialButtons, .cl-socialButtonsBlock, .cl-dividerRow, .cl-formFieldRow,
+.cl-formField, .cl-formButtonPrimary, .cl-otpCodeField, .cl-alert,
+.cl-identityPreview, .cl-footer {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
 }
+.cl-card, .cl-cardBox, .cl-main, .cl-form, .cl-formContainer {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  padding: 0 !important;
+}
+.cl-card { box-shadow: none !important; border: 0 !important; background: transparent !important; }
+.cl-formFieldInput, .cl-socialButtonsBlockButton { box-sizing: border-box !important; }
 
